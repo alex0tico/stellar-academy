@@ -6,6 +6,8 @@ Un MVP (producto mínimo viable) es la versión más simple de un producto que p
 
 Los conceptos se aplican a proyectos construidos sobre Stellar, pero son útiles para cualquier emprendimiento tecnológico.
 
+Si estás armando un proyecto para entregar, sobre todo al hackathon Build Your Bridge, empieza por [Lo indispensable para desarrollar](lo-indispensable-para-desarrollar.md). Es una hoja de ruta y una lista para revisar que tu entrega esté completa.
+
 ## Qué aprenderás
 
 - Cómo definir un problema y a quién afecta.
@@ -21,7 +23,7 @@ Los conceptos se aplican a proyectos construidos sobre Stellar, pero son útiles
 
 | Archivo | Descripción |
 |---------|-------------|
-| — | Material en preparación |
+| [Lo indispensable para desarrollar](lo-indispensable-para-desarrollar.md) | Hoja de ruta y lista de verificación para construir tu proyecto y revisar la entrega, incluido el hackathon Build Your Bridge. |
 
 ## Próximamente
 

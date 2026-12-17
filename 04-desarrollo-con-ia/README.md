@@ -6,6 +6,8 @@ Sin embargo, el código generado por una IA no reemplaza la comprensión. Es imp
 
 Esta categoría reúne ideas para usar la IA como apoyo al aprendizaje de forma responsable.
 
+Si estás construyendo un proyecto y no programas, el camino con IA está integrado en la guía [Lo indispensable para desarrollar](../05-producto-y-mvp/lo-indispensable-para-desarrollar.md#si-no-programas).
+
 ## Qué aprenderás
 
 - Cómo plantear buenas preguntas y pedidos a una herramienta de IA.
